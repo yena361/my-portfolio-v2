@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flawa Wear Brand Site | Yvonne Wambui</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- GLOBAL NAVIGATION (Note the ../ paths) -->
+    <nav class="navbar">
+        <a href="../index.html" class="nav-logo">YW.</a>
+        <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../skills.html">Skills</a></li>
+            <li><a href="../projects.html">Projects</a></li>
+            <li><a href="../experience.html">Experience</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle">🌙 Dark</button>
+    </nav>
+
+    <!-- BACK BUTTON -->
+    <div class="back-link-container">
+        <a href="../projects.html" class="back-link">&larr; Back to All Projects</a>
+    </div>
+
+    <!-- CASE STUDY CONTENT -->
+    <main class="case-study">
+        <h1>Flawa Wear Brand Site</h1>
+        <p class="case-subtitle">A maximalist streetwear e-commerce viewing page featuring custom branding and optimized cloud deployment.</p>
+
+        <!-- HERO IMAGE (Make sure flawa-wear.jpg is in your root images/ folder) -->
+        <div class="case-hero" 
+             style="background-image: url('../images/flawa-wear.jpg'); 
+                    background-size: cover; 
+                    background-position: center; 
+                    height: 300px; 
+                    border-radius: 12px; 
+                    margin-bottom: 3rem;">
+        </div>
+
+        <div class="case-grid">
+            <div class="case-section">
+                <h2>The Challenge</h2>
+                <p>Streetwear brands rely heavily on high-impact visual storytelling and seamless user experiences to convert visitors into buyers. However, media-heavy sites often suffer from slow load times and poor mobile responsiveness if not architected correctly.</p>
+            </div>
+
+            <div class="case-section">
+                <h2>The Solution</h2>
+                <p>Designed and developed a bold, responsive frontend architecture using a Neo-Brutalist aesthetic. Implemented a strict CSS variable system for instant Dark/Light mode toggling and integrated AWS S3 for optimized, high-speed image hosting.</p>
+            </div>
+
+            <div class="case-section full-width">
+                <h2>Tech Stack & Infrastructure</h2>
+                <div class="skill-tags">
+                    <span class="tag">HTML5 & CSS3</span>
+                    <span class="tag">JavaScript (DOM & UI Logic)</span>
+                    <span class="tag">AWS S3 Hosting</span>
+                    <span class="tag">Responsive Grid Layout</span>
+                    <span class="tag">CSS Variables (Theming)</span>
+                </div>
+            </div>
+
+            <div class="case-section">
+                <h2>Key Outcomes</h2>
+                <ul class="detail-list">
+                    <li>Achieved a 100% Lighthouse performance score for optimized media assets.</li>
+                    <li>Delivered seamless cross-device compatibility (Desktop, Tablet, Mobile).</li>
+                    <li>Successfully translated a complex brand identity into a cohesive, interactive codebase.</li>
+                </ul>
+            </div>
+
+            <div class="case-section">
+                <h2>Links</h2>
+                <div class="project-links">
+                    <!-- Replace # with your actual Flawa Wear live link -->
+                    <a href="https://yena361.github.io/FlawaWear/" target="_blank" class="btn-primary">View Live Site</a>
+                    <!-- Replace # with your actual Flawa Wear GitHub repo link -->
+                    <a href="https://github.com/yena361/FlawaWear" target="_blank" class="btn-secondary">GitHub Repository</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Yvonne Wambui. Built with precision.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
