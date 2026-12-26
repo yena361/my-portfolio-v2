@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Transit System | Yvonne Wambui</title>
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- GLOBAL NAVIGATION (Note the ../ paths) -->
+    <nav class="navbar">
+        <a href="../index.html" class="nav-logo">YW.</a>
+        <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links">
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../skills.html">Skills</a></li>
+            <li><a href="../projects.html">Projects</a></li>
+            <li><a href="../experience.html">Experience</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle">🌙 Dark</button>
+    </nav>
+
+    <!-- BACK BUTTON -->
+    <div class="back-link-container">
+        <a href="../projects.html" class="back-link">&larr; Back to All Projects</a>
+    </div>
+
+    <!-- CASE STUDY CONTENT -->
+    <main class="case-study">
+        <h1>Student Transit System</h1>
+        <p class="case-subtitle">Automating student dismissal to reduce parental anxiety and improve vulnerable highschool students' safety.</p>
+
+        <div class="case-hero" 
+         style="background-image: url('../images/transit-system.jpg'); 
+            background-size: cover; 
+            background-position: center; 
+            height: 300px; 
+            border-radius: 12px; 
+            margin-bottom: 3rem;">
+</div>
+
+        <div class="case-grid">
+            <div class="case-section">
+                <h2>The Challenge</h2>
+                <p>During peak dismissal hours, parents experienced significant stress due to lack of real-time visibility into their child's pickup status. Manual verification processes were slow, error-prone, and created dangerous congestion at school gates.</p>
+            </div>
+
+            <div class="case-section">
+                <h2>The Solution</h2>
+                <p>Built a secure web application that allows parents to receive instant SMS/email notifications when their child is checked out. Implemented role-based access control for staff and an audit trail for all transit events. The system also provides for real-time GPS tracking of students once the journey begins and location is shared by the respective driver and said loaction can only be accessed by respective class teachers, school head and authorised parents/ Guardians who are pre-approved by the school head after providing a student's accurate admission numer,Full name and Class/Grade.</p>
+            </div>
+
+            <div class="case-section full-width">
+                <h2>Tech Stack & Infrastructure</h2>
+                <div class="skill-tags">
+                    <span class="tag">PHP Backend</span>
+                    <span class="tag">MySQL Database</span>
+                    <span class="tag">HTML5/CSS3</span>
+                    <span class="tag">AWS EC2 Hosting</span>
+                    <span class="tag">Git Version Control</span>
+                </div>
+            </div>
+
+            <div class="case-section">
+                <h2>Key Outcomes</h2>
+                <ul class="detail-list">
+                    <li>Reduced average pickup wait time by 40%</li>
+                    <li>Eliminated manual paper-based verification entirely</li>
+                    <li>Achieved 99.8% notification delivery rate</li>
+                </ul>
+            </div>
+
+            <div class="case-section">
+                <h2>Links</h2>
+                <div class="project-links">
+                    <p class="legal-text">Due to legal restrictions, a live demo is not available.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 Yvonne Wambui. Built with precision.</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
